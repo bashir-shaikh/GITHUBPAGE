@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Netflix | Watch Movies & TV Shows</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#" class="logo">NETFLIX</a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#trending">Trending</a>
+            <a href="#movies">Movies</a>
+            <a href="#shows">TV Shows</a>
+        </nav>
+
+        <div class="nav-actions">
+            <input type="text" id="searchInput"
+                   placeholder="Search titles...">
+
+            <button class="signin-btn">Sign In</button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <span class="featured-label">NETFLIX ORIGINAL</span>
+
+            <h1>THE LAST<br>FRONTIER</h1>
+
+            <div class="movie-info">
+                <span class="match">98% Match</span>
+                <span>2026</span>
+                <span>Action / Thriller</span>
+                <span class="rating">16+</span>
+            </div>
+
+            <p>
+                In a world where darkness controls everything,
+                one hero must fight to protect humanity.
+                An unforgettable journey begins.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="play-btn" id="playFeatured">
+                    ▶ Play
+                </button>
+
+                <button class="info-btn" id="moreInfo">
+                    ⓘ More Info
+                </button>
+            </div>
+        </div>
+
+        <div class="hero-overlay"></div>
+
+    </section>
+
+    <!-- TRENDING -->
+    <section class="movie-section" id="trending">
+
+        <h2>Trending Now</h2>
+
+        <div class="movie-row">
+
+            <article class="movie-card" data-title="Stranger Things">
+                <img src="https://image.tmdb.org/t/p/w500/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg" alt="Stranger Things">
+                <span class="rank">01</span>
+            </article>
+
+            <article class="movie-card" data-title="Wednesday">
+                <img src="https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg" alt="Wednesday">
+                <span class="rank">02</span>
+            </article>
+
+            <article class="movie-card" data-title="The Witcher">
+                <img src="https://image.tmdb.org/t/p/w500/7vjaCdMw15FEbXyLQTVa04URsPm.jpg" alt="The Witcher">
+                <span class="rank">03</span>
+            </article>
+
+            <article class="movie-card" data-title="Money Heist">
+                <img src="https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg" alt="Money Heist">
+                <span class="rank">04</span>
+            </article>
+
+            <article class="movie-card" data-title="Dark">
+                <img src="https://image.tmdb.org/t/p/w500/apbrbWs8M9lyOpJYU5WXrpFbk1Z.jpg" alt="Dark">
+                <span class="rank">05</span>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- POPULAR MOVIES -->
+    <section class="movie-section" id="movies">
+
+        <h2>Popular Movies</h2>
+
+        <div class="movie-row">
+
+            <article class="movie-card" data-title="Extraction">
+                <img src="https://image.tmdb.org/t/p/w500/nygOUcBKPHFTbxsYRFZVePqgPK6.jpg" alt="Extraction">
+            </article>
+
+            <article class="movie-card" data-title="Interstellar">
+                <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" alt="Interstellar">
+            </article>
+
+            <article class="movie-card" data-title="Inception">
+                <img src="https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg" alt="Inception">
+            </article>
+
+            <article class="movie-card" data-title="The Batman">
+                <img src="https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg" alt="The Batman">
+            </article>
+
+            <article class="movie-card" data-title="Dune">
+                <img src="https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg" alt="Dune">
+            </article>
+
+        </div>
+    </section>
+
+    <!-- TV SHOWS -->
+    <section class="movie-section" id="shows">
+
+        <h2>Popular TV Shows</h2>
+
+        <div class="movie-row">
+
+            <article class="movie-card" data-title="Breaking Bad">
+                <img src="https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg" alt="Breaking Bad">
+            </article>
+
+            <article class="movie-card" data-title="Peaky Blinders">
+                <img src="https://image.tmdb.org/t/p/w500/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg" alt="Peaky Blinders">
+            </article>
+
+            <article class="movie-card" data-title="The Boys">
+                <img src="https://image.tmdb.org/t/p/w500/stTEycfG9928HYGEISBFaG1ngjM.jpg" alt="The Boys">
+            </article>
+
+            <article class="movie-card" data-title="Lupin">
+                <img src="https://image.tmdb.org/t/p/w500/sgxawbFB5Vi5OkPWQLNfl3dvkNJ.jpg" alt="Lupin">
+            </article>
+
+            <article class="movie-card" data-title="The 100">
+                <img src="https://image.tmdb.org/t/p/w500/wcaDIAG1QdXQLRaj4vC1EFdBT2.jpg" alt="The 100">
+            </article>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>NETFLIX</h2>
+        <p>Unlimited Entertainment. Anytime. Anywhere.</p>
+        <p class="copyright">
+            © 2026 Netflix Clone Project | Built for Cloud & DevOps Learning
+        </p>
+    </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
